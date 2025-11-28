@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Chests
+comment0.text=\n\ Chest\ class\ is\ inherited\ from\ its\ parent\ the\ Items\ class,\ where\ they\ share\ same\ fields/methods\n\ Chest\ contains\ additional\ properties\ due\ it\ being\ fixed\ and\ requiring\ an\ 'open'\ functionality\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=pName\ pIsHIdden\ pWeight
+comment1.target=Chests(java.lang.String,\ boolean,\ int)
+comment1.text=\n\ constructor\ method\ that\ initialises\ the\ fields\ \n
+comment2.params=state
+comment2.target=void\ setChestState(boolean)
+comment2.text=\n\ set\ method\ that\ sets\ the\ current\ state\ of\ this\ chest\n
+comment3.params=
+comment3.target=boolean\ getChestState()
+comment3.text=\n\ get\ method\ that\ returns\ that\ current\ state\ of\ the\ chest\n
+comment4.params=
+comment4.target=java.lang.String\ randomEffectsGenerator()
+comment4.text=\n\ method\ that\ calculates\ a\ random\ effect\ and\ returns\ this\ to\ the\ player\ class\ in\ order\ to\ calculate\ what\ gets\ loaded\ in\n
+numComments=5

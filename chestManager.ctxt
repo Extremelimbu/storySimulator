@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=chestManager
+comment0.text=\n\ Responsible\ for\ managing\ the\ Chest\ class\ with\ its\ own\ separate\ methods\ that\ handle\ loading\ and\ initialsing\ each\ new\ chest\n\ @Extreme\ Limbu\n\ @2.02\n
+comment1.params=
+comment1.target=chestManager()
+comment1.text=\n\ constructor\ method\ where\ the\ potions\ object\ is\ instantiated\n
+comment2.params=pChests
+comment2.target=void\ storeChests(Chests[])
+comment2.text=\n\ initalises\ the\ chest\ values\ when\ loaded\n
+numComments=3
